@@ -1,0 +1,1 @@
+import{a as e,i as t,n,o as r,r as i,t as a}from"./index-BVMtw9pT.js";var o={class:`about`},s={__name:`AboutView`,setup(s){let c=a();return(a,s)=>(t(),i(`div`,o,[s[1]||=n(`h1`,null,`About`,-1),n(`button`,{onClick:s[0]||=(...t)=>e(c).increaseCount&&e(c).increaseCount(...t)},r(e(c).count),1)]))}};export{s as default};
